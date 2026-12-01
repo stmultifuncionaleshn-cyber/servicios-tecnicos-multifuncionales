@@ -46,7 +46,24 @@ window.NEGOCIO = {
       "texto": "Instalación de programas, sistemas operativos, impresoras, redes y equipos nuevos listos para usar."
     }
   ],
-  "publicaciones": [],
+  "publicaciones": [
+    {
+      "id": 1796149254313,
+      "etiqueta": "Nuevo",
+      "titulo": "NUEVAS IMPRESORAS TERMICAS NANOTECH",
+      "texto": "",
+      "imagen": "20261201_121707.jpg",
+      "productoId": 1796147010402
+    },
+    {
+      "id": 1796149159860,
+      "etiqueta": "Nuevo",
+      "titulo": "NUEVAS ESCANER PISTOLAS INALAMBRICAS ",
+      "texto": "",
+      "imagen": "20261201_121713.jpg",
+      "productoId": 1796147701949
+    }
+  ],
   "politicas": [
     {
       "titulo": "Garantía de Productos",
@@ -101,8 +118,42 @@ window.NEGOCIO = {
   ],
   "productos": [
     {
+      "id": 1796147701949,
+      "nombre": "ESCANER DE PISTOLA INALAMBRICO",
+      "marca": "NANOTECH",
+      "categoria": "Computadoras",
+      "descripcion": "",
+      "precio": "",
+      "imagen": "ESCANER DE BARRA.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "USB :1D",
+        "TIENE: CCD",
+        "HONDA DE : 50M",
+        "BLUETOOTH",
+        "DROP TEST : 1.5M",
+        "USB",
+        "BATERIA : 2200mAh"
+      ]
+    },
+    {
+      "id": 1796147010402,
+      "nombre": "IMPRESORA TERMICA",
+      "marca": " NENOTECH",
+      "categoria": "Impresoras",
+      "descripcion": "",
+      "precio": "",
+      "imagen": "IMPRESORATERMICA.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Método de impresión: Linea térmica",
+        "Diámetro de rollo de papel: 80mm (MAXIMO)",
+        "Interfaz: USB+LAN+Serial"
+      ]
+    },
+    {
       "id": 1,
-      "nombre": "Laptop 14\" 16GB / 256GB",
+      "nombre": "Laptop 14 LATITUDE",
       "marca": "DELL LATITUDE",
       "categoria": "Computadoras",
       "descripcion": "Ideal para estudio y oficina. Incluye cargador y garantía.",
