@@ -123,7 +123,7 @@ window.NEGOCIO = {
       "marca": "NANOTECH",
       "categoria": "Computadoras",
       "descripcion": "",
-      "precio": "",
+      "precio": "2,200.00",
       "imagen": "ESCANER DE BARRA.jpg",
       "disponible": true,
       "especificaciones": [
@@ -142,7 +142,7 @@ window.NEGOCIO = {
       "marca": " NENOTECH",
       "categoria": "Impresoras",
       "descripcion": "",
-      "precio": "",
+      "precio": "2,200.00",
       "imagen": "IMPRESORATERMICA.jpg",
       "disponible": true,
       "especificaciones": [
@@ -180,7 +180,7 @@ window.NEGOCIO = {
         "Conexión: USB y Wi-Fi",
         "Caja de maantenimiento"
       ],
-      "precio": "7,500",
+      "precio": "7,500.00",
       "imagen": "EPSONL3350.jpg",
       "disponible": true
     },
