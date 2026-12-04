@@ -118,6 +118,16 @@ window.NEGOCIO = {
   ],
   "productos": [
     {
+      "id": 1796404981003,
+      "nombre": "LOKER BLANCO CON 6 ESPACIOS",
+      "marca": "",
+      "categoria": "Escritorios",
+      "descripcion": "",
+      "precio": "3,800.00",
+      "imagen": "archivador.jpg",
+      "disponible": true
+    },
+    {
       "id": 1796147701949,
       "nombre": "ESCANER DE PISTOLA INALAMBRICO",
       "marca": "NANOTECH",
