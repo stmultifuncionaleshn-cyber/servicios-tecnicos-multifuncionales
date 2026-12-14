@@ -7,14 +7,14 @@ window.NEGOCIO = {
   "moneda": "L",
   "telefono": "+504 3386-4811",
   "whatsapp": "+504 3386-4811 ",
-  "mensajeWhatsapp": "¡BIENVENIDOS! Gracias por contactarnos. ¿En que podemos ayudarle? Con gusto atenderemos su consulta.",
+  "mensajeWhatsapp": "Hola, quiero solicitar sus servicios. ¿Me pueden brindar Información y disponibilidad?",
   "gerente": {
     "nombre": "Gerente",
     "telefono": "+504 3395-4137"
   },
   "direccion": "B. Plaza de Armas , Frente al estadio Romualdo Bueso P. ",
   "referencia": "Esquina opuesta a Pollo Loco , La Esperanza , Intibuca ",
-  "mapaUrl": "",
+  "mapaUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3866.058883415412!2d-88.17552372537504!3d14.308011484174157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f6455c1263bba67%3A0x91ee129d6ee80eaa!2sSTM%20Servicios%20Tecnicos%20Multifuncionales!5e0!3m2!1ses!2shn!4v1796415652756!5m2!1ses!2shn",
   "horarios": [
     {
       "dia": "Lunes a Viernes",
@@ -46,24 +46,7 @@ window.NEGOCIO = {
       "texto": "Instalación de programas, sistemas operativos, impresoras, redes y equipos nuevos listos para usar."
     }
   ],
-  "publicaciones": [
-    {
-      "id": 1796149254313,
-      "etiqueta": "Nuevo",
-      "titulo": "NUEVAS IMPRESORAS TERMICAS NANOTECH",
-      "texto": "",
-      "imagen": "20261201_121707.jpg",
-      "productoId": 1796147010402
-    },
-    {
-      "id": 1796149159860,
-      "etiqueta": "Nuevo",
-      "titulo": "NUEVAS ESCANER PISTOLAS INALAMBRICAS ",
-      "texto": "",
-      "imagen": "20261201_121713.jpg",
-      "productoId": 1796147701949
-    }
-  ],
+  "publicaciones": [],
   "politicas": [
     {
       "titulo": "Garantía de Productos",
@@ -110,17 +93,106 @@ window.NEGOCIO = {
     {
       "nombre": "Centro de Fotocopiado",
       "icono": "📦"
-    },
-    {
-      "nombre": "Arrendamiento De Equipo de Fotocopiado COLOR LASER / MONOCROMATICO",
-      "icono": "🖨️"
     }
   ],
   "productos": [
     {
+      "id": 1797286833557,
+      "nombre": "Bateria Forza Power Technologies 800VA",
+      "marca": "Forza",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Ideal para:\nComputadoras y Accesorios, Estaciones de Trabajo, Impresoras de Oficina",
+      "precio": "2,619.00",
+      "imagen": "1797287362231.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Nivel de Protección: 5",
+        "Tomas: 6 de corriente",
+        "Respaldo: 25 Minutos"
+      ]
+    },
+    {
+      "id": 1797286752464,
+      "nombre": "Disco de Estado Solido 256 GB",
+      "marca": "HIKSEMI",
+      "categoria": "Electrodomésticos",
+      "descripcion": "",
+      "precio": "2,200.00",
+      "imagen": "HIKSEMI DISCO.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Almacenamiento: 256GB",
+        "Sata: 3.0",
+        "tipo: SSD 2.5"
+      ]
+    },
+    {
+      "id": 1797286480276,
+      "nombre": "Bateria Forza Power Technologies 600VA",
+      "marca": "Forza",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Ideal para:\nComputadoras y Accesorios, Estaciones de Trabajo, Impresoras de Oficina",
+      "precio": "2,225.00",
+      "imagen": "BATERIA.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Nivel de Protección: 5",
+        "Tomas: 6 de corriente",
+        "Respaldo: 25 Minutos"
+      ]
+    },
+    {
+      "id": 1797285623080,
+      "nombre": "Mouse Inalámbrico",
+      "marca": "nenotech",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Mouse Inalámbrico ergonómico de 2.4GHz, ligero y fácil de usar en oficina o en casa ",
+      "precio": 180,
+      "imagen": "MOUSE.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Sensor: Óptico",
+        "Cantidad de Botones: 4",
+        "Conectividad: Inalámbrica",
+        "Compatibilidad: Windows, MacOS, Android",
+        "Alimentación: 2 Baterías AA 1.5V"
+      ]
+    },
+    {
+      "id": 1797285011257,
+      "nombre": "Splitter",
+      "marca": " Xtech",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Distribuidor  de Señal HDMI de cuatro puertos resolución 4K.",
+      "precio": 395,
+      "imagen": "ADAPTER1.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Ofrece: Power Adapter Include",
+        "4K/2K: Video Resolution",
+        "HDMI: 4 Ports",
+        "3D: Formato Combatible"
+      ]
+    },
+    {
+      "id": 1797284697177,
+      "nombre": "Adaptador HDMI/VGA",
+      "marca": "ARGOMtech",
+      "categoria": "Electrodomésticos",
+      "descripcion": "",
+      "precio": 150,
+      "imagen": "ADAPTER.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Entrada: HDMI",
+        "Salida: VGA",
+        "FRAMES: 60Hz"
+      ]
+    },
+    {
       "id": 1796404981003,
       "nombre": "LOKER BLANCO CON 6 ESPACIOS",
-      "marca": "",
+      "marca": "lock",
       "categoria": "Escritorios",
       "descripcion": "",
       "precio": "3,800.00",
@@ -130,7 +202,7 @@ window.NEGOCIO = {
     {
       "id": 1796147701949,
       "nombre": "ESCANER DE PISTOLA INALAMBRICO",
-      "marca": "NANOTECH",
+      "marca": "nenotech",
       "categoria": "Computadoras",
       "descripcion": "",
       "precio": "2,200.00",
@@ -149,7 +221,7 @@ window.NEGOCIO = {
     {
       "id": 1796147010402,
       "nombre": "IMPRESORA TERMICA",
-      "marca": " NENOTECH",
+      "marca": "nenotech",
       "categoria": "Impresoras",
       "descripcion": "",
       "precio": "2,200.00",
@@ -180,8 +252,8 @@ window.NEGOCIO = {
     },
     {
       "id": 3,
-      "nombre": "Impresora Multifuncional Flujo Continuo",
-      "marca": "Epson L3350",
+      "nombre": "Impresora Multifuncional Flujo Continuo L3350",
+      "marca": "Epson",
       "categoria": "Impresoras",
       "descripcion": "Imprime / Copia / Escanea / WIFI",
       "especificaciones": [
@@ -197,7 +269,7 @@ window.NEGOCIO = {
     {
       "id": 5,
       "nombre": "ARMARIO PERSINA 2 PUERTAS",
-      "marca": "",
+      "marca": "Lock",
       "categoria": "Escritorios",
       "descripcion": "Superficie amplia, estructura resistente, fácil de armar.",
       "especificaciones": [],
@@ -220,8 +292,8 @@ window.NEGOCIO = {
     },
     {
       "id": 7,
-      "nombre": "Impresora láser monocromática",
-      "marca": "EPSON WF-5899",
+      "nombre": "Impresora láser monocromática WF-5899",
+      "marca": "Epson",
       "categoria": "Impresoras",
       "descripcion": "Rápida y económica para documentos de oficina.",
       "especificaciones": [
@@ -233,8 +305,8 @@ window.NEGOCIO = {
     },
     {
       "id": 8,
-      "nombre": "Impresora Multifuncional Fujo Continuo",
-      "marca": "EPSON L4360",
+      "nombre": "Impresora Multifuncional Fujo Continuo L4360",
+      "marca": "Epson ",
       "categoria": "Impresoras",
       "descripcion": "Imprime / Copia / Escanea / WIFI / Duplex Automático ",
       "especificaciones": [
