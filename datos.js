@@ -89,10 +89,6 @@ window.NEGOCIO = {
     {
       "nombre": "Escritorios",
       "icono": "🪑"
-    },
-    {
-      "nombre": "Centro de Fotocopiado",
-      "icono": "📦"
     }
   ],
   "productos": [
@@ -116,7 +112,7 @@ window.NEGOCIO = {
       "id": 1797290263861,
       "nombre": "Kit de Tinta original 504  (juego de 4 colores)",
       "marca": "Epson",
-      "categoria": "Computadoras",
+      "categoria": "Impresoras",
       "descripcion": "Compatible con impresoras de tanque. Rinde para miles de páginas.",
       "precio": 1295,
       "imagen": "KIT504.jpg",
