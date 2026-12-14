@@ -97,6 +97,48 @@ window.NEGOCIO = {
   ],
   "productos": [
     {
+      "id": 1797290485610,
+      "nombre": "Mouse Inalámbrico",
+      "marca": "Xtech",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Mouse Inalámbrico ergonómico de 2.4GHz, ligero y fácil de usar en oficina o en casa ",
+      "precio": 200,
+      "imagen": "MOUSEXTECH.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Sensor: Óptico",
+        "Cantidad de Botones: 4",
+        "Conectividad: Inalámbrica",
+        "Compatibilidad: Windows, MacOS, Android, Linux"
+      ]
+    },
+    {
+      "id": 1797290263861,
+      "nombre": "Kit de Tinta original 504  (juego de 4 colores)",
+      "marca": "Epson",
+      "categoria": "Computadoras",
+      "descripcion": "Compatible con impresoras de tanque. Rinde para miles de páginas.",
+      "precio": 1295,
+      "imagen": "KIT504.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Colores: BK, CYAN, MAGENTA , AMARILLO"
+      ]
+    },
+    {
+      "id": 1797290102232,
+      "nombre": "Kit de Tintas Genéricas 544 ",
+      "marca": "",
+      "categoria": "Impresoras",
+      "descripcion": "Compatible con impresoras de tanque.",
+      "precio": 480,
+      "imagen": "KITGENERICO544.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Colores: BK, CYAN, MAGENTA , AMARILLO"
+      ]
+    },
+    {
       "id": 1797286833557,
       "nombre": "Bateria Forza Power Technologies 800VA",
       "marca": "Forza",
@@ -279,7 +321,7 @@ window.NEGOCIO = {
     },
     {
       "id": 6,
-      "nombre": "Tinta original (juego de 4 colores)",
+      "nombre": "Kit de Tinta original 544 (juego de 4 colores)",
       "marca": "Epson",
       "categoria": "Impresoras",
       "descripcion": "Compatible con impresoras de tanque. Rinde para miles de páginas.",
