@@ -93,6 +93,69 @@ window.NEGOCIO = {
   ],
   "productos": [
     {
+      "id": 1797350365111,
+      "nombre": "Swicht Desktop",
+      "marca": "TP-Link",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Fácil de Instalar y rapido de transmitir.",
+      "precio": 400,
+      "imagen": "SWICHT.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Puertos: 8 x 10/100Mbps",
+        "Swithching: capacity: 1.6 Gbps",
+        "Dimensions: 5.3 x 3.1 x 0.9 in"
+      ]
+    },
+    {
+      "id": 1797350282453,
+      "nombre": "Extensor de Wi-Fi ",
+      "marca": "TP-Link",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Extensor de rango, perfecto para una red LAN ",
+      "precio": 650,
+      "imagen": "EXTENSOR.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "CUBRE LA ZONA SIN SEÑAL DE WI-FI",
+        "300Mpbs 2.4GHz",
+        "Conecta a: PC",
+        "Consola de juego",
+        "Television Inteligente"
+      ]
+    },
+    {
+      "id": 1797349211164,
+      "nombre": "Disco de Estado Solido 512 GB",
+      "marca": "HIKSEMI",
+      "categoria": "Electrodomésticos",
+      "descripcion": "",
+      "precio": "3,200.00",
+      "imagen": "1797348601257.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Almacenamiento: 512GB",
+        "Sata: 3.0",
+        "tipo: SSD 2.5"
+      ]
+    },
+    {
+      "id": 1797349064541,
+      "nombre": "Mouse Alámbrico",
+      "marca": "Xtech",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Ligero y fácil de usar en oficina o en casa ",
+      "precio": 150,
+      "imagen": "1797348599254.jpg",
+      "disponible": true,
+      "especificaciones": [
+        "Sensor: Óptico",
+        "Cantidad de Botones: 2",
+        "Conectividad: Alámbrica",
+        "Compatibilidad: Windows, MacOS, Android, Linux"
+      ]
+    },
+    {
       "id": 1797290485610,
       "nombre": "Mouse Inalámbrico",
       "marca": "Xtech",
@@ -230,7 +293,7 @@ window.NEGOCIO = {
     {
       "id": 1796404981003,
       "nombre": "LOKER BLANCO CON 6 ESPACIOS",
-      "marca": "lock",
+      "marca": "Lock",
       "categoria": "Escritorios",
       "descripcion": "",
       "precio": "3,800.00",
@@ -241,7 +304,7 @@ window.NEGOCIO = {
       "id": 1796147701949,
       "nombre": "ESCANER DE PISTOLA INALAMBRICO",
       "marca": "nenotech",
-      "categoria": "Computadoras",
+      "categoria": "Electrodomésticos",
       "descripcion": "",
       "precio": "2,200.00",
       "imagen": "ESCANER DE BARRA.jpg",
